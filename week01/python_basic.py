@@ -22,4 +22,5 @@ print(a[-1])
 print(a[0:3])
 
 # 4. 리스트(List)
-print("---문자열 ---")
+print("/n--- 리스트 ---")
+print()
