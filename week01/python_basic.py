@@ -31,4 +31,26 @@ a.append(5)
 print(a)
 
 # 5. 딕셔너리(Dicitonary)
-print("\n---문자열 ---")
+print("\n---딕셔너리 ---")
+dic = {'name': 'Hong', 'phone': '01012345678','birth': '0814'}
+print(dic['name'])
+print(dic.keys())
+
+# 6. 제어문( if, for, while)
+print("\n---제어문 ---")
+money = 1300
+if money >= 1200:
+    print('버스를 탈 수 있습니다')
+test_list = ['one', 'two', 'three']
+for i in test_list:
+    print(i + '!')
+
+# 7. 함수 정의
+print("\n--- 함수 ---")
+def sum1(a, b):
+    return a + b
+print(sum1(10, 20))
+
+# 8. 파일 입출력 (실행 시 example.txt 파일이 생성됨)
+print("\n--- 파일 입출력 ---")
+withopen('example.txt','w') as f:
