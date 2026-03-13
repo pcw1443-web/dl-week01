@@ -53,4 +53,5 @@ print(sum1(10, 20))
 
 # 8. 파일 입출력 (실행 시 example.txt 파일이 생성됨)
 print("\n--- 파일 입출력 ---")
-withopen('example.txt','w') as f:
+with open('example.txt','w') as f:
+    f.write("Now isbetter than ")
