@@ -8,7 +8,7 @@ print(a  % b)
 print(a // b)
 
 # 2. 문자열 다루기 
-print("/n---문자열 ---")
+print("\n---문자열 ---")
 s1 = 'Hello python'
 head = 'python'
 tail = 'is fun'
@@ -22,5 +22,13 @@ print(a[-1])
 print(a[0:3])
 
 # 4. 리스트(List)
-print("/n--- 리스트 ---")
-print()
+print("\n--- 리스트 ---")
+a = [1, 2, 3]
+b = ['Life', 'is', 'too', 'short']
+a[2] = 99
+print(a)
+a.append(5)
+print(a)
+
+# 5. 딕셔너리(Dicitonary)
+print("\n---문자열 ---")
